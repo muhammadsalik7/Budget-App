@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6ff;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  display: inline-block;
+  width: 45%;
+  vertical-align: top;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: #4f6df5;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Summary */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  background: #4f6df5;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.summary div {
+  text-align: center;
+  width: 33%;
+}
+
+/* List */
+.list {
+  background: white;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* Expense Item */
+.expense-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9f9ff;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+/* blue bar */
+.bar {
+  width: 5px;
+  height: 40px;
+  background: #4f6df5;
+  border-radius: 10px;
+  margin-right: 10px;
+}
+
+/* text */
+.expense-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.expense-info h4 {
+  font-size: 15px;
+}
+
+.expense-info p {
+  font-size: 12px;
+  color: gray;
+}
+
+/* amount */
+.expense-amount {
+  min-width: 80px;
+  text-align: right;
+  font-weight: bold;
+  margin-right: 40%;
+}
+
+/* actions */
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.actions button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit {
+  background: #ffe08a;
+}
+
+.delete {
+  background: #ff6b6b;
+  color: white;
+}
+
+.actions i {
+  font-size: 14px;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+  }
+
+  .summary {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
